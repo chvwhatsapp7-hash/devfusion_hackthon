@@ -1,0 +1,369 @@
+.timeline-page {
+  padding: 60px 8%;
+  background: #f9fafc;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ================= MAIN TITLE ================= */
+
+.timeline-main-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #1e293b;
+}
+
+/* ================= CARD ================= */
+
+.timeline-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.05);
+  margin-bottom: 60px;
+}
+
+.timeline-card-title {
+  font-size: 24px;
+  margin-bottom: 30px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.timeline-content {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* ================= PIE CHART ================= */
+
+.timeline-chart {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.pie-chart {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: conic-gradient(
+    #3b82f6 0% 15%,
+    #22c55e 15% 25%,
+    #8b5cf6 25% 85%,
+    #1e293b 85% 100%
+  );
+}
+
+/* ================= PHASE LIST ================= */
+
+.timeline-details {
+  flex: 1;
+}
+
+.phase-heading {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.phase-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.phase-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.blue { background: #3b82f6; }
+.green { background: #22c55e; }
+.purple { background: #8b5cf6; }
+.dark { background: #1e293b; }
+
+.badge {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.blue-bg { background: #3b82f6; }
+.green-bg { background: #22c55e; }
+.purple-bg { background: #8b5cf6; }
+.dark-bg { background: #1e293b; }
+
+/* ================= DETAILED SECTION ================= */
+
+.detailed-section {
+  margin-top: 80px;
+}
+
+.detailed-title {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 40px;
+  color: #4f46e5;
+  text-align: left;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* GRID */
+.phase-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* CARD */
+.phase-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border-left: 6px solid #111827;
+  text-align: left;
+}
+
+.phase-card h3 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.phase-sub {
+  color: #4f46e5;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.phase-card h4 {
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+.phase-card ul {
+  padding-left: 18px;
+  margin-bottom: 15px;
+}
+
+.phase-card li {
+  margin-bottom: 6px;
+}
+
+.output-box {
+  background: #e6f4ea;
+  padding: 12px 15px;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #1e7e34;
+  margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .phase-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .phase-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* ================= VISUAL TIMELINE SECTION ================= */
+
+.visual-timeline-wrapper {
+  margin-top: 80px;
+  position: relative;
+  padding: 40px 0;
+}
+
+.visual-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 50px;
+}
+
+.visual-timeline-container {
+  position: relative;
+  width: 90%;
+  margin: auto;
+}
+
+/* Vertical Line */
+.vertical-line {
+  position: absolute;
+  left: 50%;
+  top: -20px;      /* extends above */
+  width: 4px;
+  height: 110%;    /* makes it longer */
+  background: #ddd;
+  transform: translateX(-50%);
+}
+
+
+/* Timeline Item */
+.visual-item {
+  width: 50%;
+  position: relative;
+  margin-bottom: 60px;
+}
+
+.visual-item.left {
+  left: 0;
+  text-align: right;
+  padding-right: 40px;
+}
+
+.visual-item.right {
+  left: 50%;
+  text-align: left;
+  padding-left: 40px;
+}
+
+/* Card */
+.visual-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.visual-card h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.visual-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Icon Circle */
+.visual-icon {
+  margin-top: 15px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+
+
+/* Step Number Circle */
+.visual-number {
+  position: absolute;
+  top: 20px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #333;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+/* Glow on hover */
+.visual-item:hover .visual-number {
+  transform: scale(1.15);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+
+.visual-item.left .visual-number {
+  right: -20px;
+}
+
+.visual-item.right .visual-number {
+  left: -20px;
+}
+
+/* Color Variations */
+.visual-icon.blue,
+.visual-number.blue {
+  background: #2563eb;
+}
+
+.visual-icon.green,
+.visual-number.green {
+  background: #16a34a;
+}
+
+.visual-icon.purple,
+.visual-number.purple {
+  background: #7c3aed;
+}
+
+.visual-icon.dark,
+.visual-number.dark {
+  background: #111827;
+}
+.visual-card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  position: relative;
+  transition: all 0.35s ease;
+  cursor: pointer;
+}
+
+/* Hover Effect */
+.visual-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+.visual-card:hover .visual-icon {
+  transform: rotate(10deg) scale(1.15);
+}
+.visual-item {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.6s ease forwards;
+}
+
+.visual-item:nth-child(1) { animation-delay: 0.2s; }
+.visual-item:nth-child(2) { animation-delay: 0.4s; }
+.visual-item:nth-child(3) { animation-delay: 0.6s; }
+.visual-item:nth-child(4) { animation-delay: 0.8s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+

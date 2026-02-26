@@ -1,0 +1,101 @@
+.challenge-container {
+  padding: 80px 60px;
+  background: #f5f6f8;
+  min-height: 100vh;
+}
+
+.challenge-title {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 50px;
+  color: #1e293b;
+}
+
+.challenge-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);  /* 4 in one row */
+  gap: 20px;
+}
+
+/* CARD */
+.challenge-card {
+  background: #ffffff !important;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+  border-left: 5px solid;
+}
+
+
+.challenge-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+
+/* Color Variants */
+.pink { border-color: #ec4899; }
+.green { border-color: #22c55e; }
+.blue { border-color: #3b82f6; }
+.red { border-color: #ef4444; }
+.orange { border-color: #f97316; }
+.teal { border-color: #14b8a6; }
+
+/* Top Section */
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.id-badge {
+  background: #e2e8f0;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.category-badge {
+  background: #dbeafe;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1d4ed8;
+}
+
+/* Title */
+.card-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.card-description {
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+
+/* Footer */
+.card-footer {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+}
+/* Tablet */
+@media (max-width: 1024px) {
+  .challenge-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .challenge-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
