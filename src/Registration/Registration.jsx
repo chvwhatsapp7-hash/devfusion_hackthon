@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import "./Registration.css";
 
 const Registration = () => {
-
   const [formData, setFormData] = useState({
     teamName: "",
     track: "",
@@ -36,13 +35,12 @@ const Registration = () => {
 
   const handleSubmit = async () => {
     try {
-
+      // ✅ Use your hosted backend URL directly
       const response = await fetch(
-        "https://dev-fusion-backend.vercel.app/api/registerapi?action=register",{
+        "https://dev-fusion-backend.vercel.app/api/registerapi?action=register",
+        {
           method: "POST",
-          headers: {
-            "Content-Type": "application/json"
-          },
+          headers: { "Content-Type": "application/json" },
           body: JSON.stringify(formData)
         }
       );
@@ -52,7 +50,7 @@ const Registration = () => {
       if (response.ok) {
         alert("Registration Successful ✅");
 
-        // Optional: reset form
+        // Reset form
         setFormData({
           teamName: "",
           track: "",
@@ -76,11 +74,9 @@ const Registration = () => {
           member5Email: "",
           member5Phone: ""
         });
-
       } else {
-        alert(data.message);
+        alert(data.message || "Registration failed ❌");
       }
-
     } catch (error) {
       console.error(error);
       alert("Something went wrong ❌");
@@ -89,14 +85,12 @@ const Registration = () => {
 
   return (
     <div className="registration-page">
-
       <h1 className="page-title">Hackathon Team Registration</h1>
       <p className="page-subtitle">
         Secure your spot! Team size must be between <b>2</b> and <b>5</b> members.
       </p>
 
       <div className="form-container">
-
         <h2 className="section-title">1. Team & Project Details</h2>
 
         <div className="form-group">
@@ -132,7 +126,6 @@ const Registration = () => {
         </div>
 
         <h2 className="section-title">2. Team Leader & Contact</h2>
-
         <div className="grid-2">
           <input type="text" placeholder="Leader Name" name="leaderName" value={formData.leaderName} onChange={handleChange} />
           <input type="email" placeholder="Leader Email" name="leaderEmail" value={formData.leaderEmail} onChange={handleChange} />
@@ -142,9 +135,7 @@ const Registration = () => {
           <input type="password" placeholder="Password" name="password" value={formData.password} onChange={handleChange} />
         </div>
 
-        <h2 className="section-title">
-          3. Team Members (Min 1, Max 4 additional)
-        </h2>
+        <h2 className="section-title">3. Team Members (Min 1, Max 4 additional)</h2>
 
         <div className="member-card required">
           <div className="grid-3">
@@ -181,7 +172,6 @@ const Registration = () => {
         <button className="submit-btn" onClick={handleSubmit}>
           CONFIRM REGISTRATION & START HACKING
         </button>
-
       </div>
     </div>
   );
